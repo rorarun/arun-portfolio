@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website for Arun Arun, Computer Science Co-op student at Acadia University."
+    />
+    <title>Arun Arun | Full-Stack Portfolio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="constellation" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top">Arun Arun</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Computer Science Co-op Student</p>
+          <h1>Building AI-powered, cloud-ready backend systems.</h1>
+          <p class="hero-text">
+            I am a third-year Computer Science student at Acadia University with a 3.95 CGPA,
+            focused on full-stack development, AI automation, cloud platforms, and database
+            performance.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Profile summary">
+          <div class="metric">
+            <span>CGPA</span>
+            <strong>3.95</strong>
+          </div>
+          <div class="panel-row">
+            <span>University</span>
+            <strong>Acadia University</strong>
+          </div>
+          <div class="panel-row">
+            <span>Recognition</span>
+            <strong>Dean's List Scholar</strong>
+          </div>
+          <div class="panel-row">
+            <span>Location</span>
+            <strong>Dartmouth, NS</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <span>Node.js / SQL / Docker</span>
+            <h3>Distributed Inventory Management System</h3>
+            <p>
+              RESTful microservices for real-time stock tracking with transactional integrity,
+              indexing, consistency checks, load testing, and cloud monitoring.
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>CI/CD / Cloud / Backend</span>
+            <h3>Cloud-Based Task Management Platform</h3>
+            <p>
+              Scalable task management backend with modular architecture, automated deployment,
+              and environment setup that reduced onboarding time by 40%.
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>Python / OpenAI API / NLP</span>
+            <h3>AI-Powered Academic Chatbot</h3>
+            <p>
+              Academic assistant handling 200+ queries, improved through prompt engineering,
+              testing, and AI workflow integration.
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>PostgreSQL / MySQL</span>
+            <h3>Financial Transaction Tracker</h3>
+            <p>
+              Query optimization project using composite indexing and pagination to reduce query
+              execution time from about 2.5 seconds to under 1 second.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section split">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Technical Toolkit</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skill-cloud reveal" aria-label="Technical skills">
+          <span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span>
+          <span>C</span><span>HTML/CSS</span><span>Flask</span><span>Node.js</span>
+          <span>AWS EC2</span><span>AWS S3</span><span>Azure DevOps</span><span>Docker</span>
+          <span>GitHub Actions</span><span>PostgreSQL</span><span>MySQL</span>
+          <span>OpenAI API</span><span>Prompt Engineering</span><span>Linux</span>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Work and Certifications</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <time>May 2025 - August 2025</time>
+            <h3>Summer Student Warehouse Operator, Labatt Brewery</h3>
+            <p>
+              Supported high-volume order processing, inventory accuracy, team coordination, and
+              fast operational problem solving.
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <time>October 2024 - January 2025</time>
+            <h3>Data Entry Assistant, Nova Data Solutions</h3>
+            <p>
+              Processed and validated data, resolved inconsistencies, and automated validation
+              workflows using Python to reduce manual work by 60%.
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <time>Certifications</time>
+            <h3>Azure, AWS, and IBM AI Fundamentals</h3>
+            <p>
+              Microsoft Azure Fundamentals, AWS Cloud Practitioner, and IBM AI Fundamentals:
+              Language and Vision in AI.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Let's Connect</p>
+          <h2>Contact</h2>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <label>
+            Name
+            <input name="name" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>Arun Arun</span>
+      <a href="mailto:arunjnv2005@gmail.com">arunjnv2005@gmail.com</a>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

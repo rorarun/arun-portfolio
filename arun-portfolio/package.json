@@ -1,0 +1,18 @@
+{
+  "name": "arun-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated full-stack portfolio website for Arun Arun.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "node",
+    "javascript"
+  ],
+  "author": "Arun Arun",
+  "license": "MIT"
+}
